@@ -1,0 +1,119 @@
+.contact {
+  position: relative;
+  min-height: 100vh;
+  padding: 8rem 5% 4rem;
+  background: linear-gradient(180deg, #0a0908 0%, #050403 100%);
+  overflow: hidden;
+}
+
+.bgGlow {
+  position: absolute;
+  top: 0; left: 50%;
+  width: 800px; height: 600px;
+  background: radial-gradient(ellipse, rgba(232,144,46,0.1) 0%, transparent 60%);
+  filter: blur(100px);
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.container { max-width: 1200px; margin: 0 auto; position: relative; z-index: 2; }
+
+.header { text-align: center; margin-bottom: 4rem; }
+
+.label {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  color: #e8902e;
+  letter-spacing: 0.2em;
+  margin-bottom: 1.2rem;
+}
+
+.title {
+  font-family: "Fraunces", serif;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 600;
+  line-height: 1.05;
+  color: #f2ede4;
+  margin-bottom: 1.2rem;
+}
+
+.title em {
+  font-style: italic;
+  background: linear-gradient(135deg, #e8902e, #f3a345);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #948a7c;
+  max-width: 540px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+  margin-bottom: 4rem;
+}
+
+.contactCard {
+  padding: 2rem;
+  background: rgba(20,17,13,0.6);
+  border: 1px solid rgba(242,237,228,0.08);
+  border-radius: 18px;
+  text-decoration: none;
+  color: #f2ede4;
+  transition: all 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  backdrop-filter: blur(10px);
+}
+
+.contactCard:hover {
+  transform: translateY(-6px);
+  border-color: rgba(232,144,46,0.4);
+  background: rgba(20,17,13,0.85);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.icon { font-size: 2rem; margin-bottom: 0.5rem; }
+
+.contactCard h3 {
+  font-family: "Fraunces", serif;
+  font-size: 1.2rem;
+  color: #e8902e;
+}
+
+.contactCard p {
+  color: #f2ede4;
+  font-size: 0.92rem;
+  word-break: break-all;
+}
+
+.action {
+  margin-top: 0.8rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  color: #3fa9d6;
+  letter-spacing: 0.05em;
+}
+
+.footer {
+  text-align: center;
+  padding-top: 3rem;
+  border-top: 1px solid rgba(242,237,228,0.08);
+  color: #948a7c;
+  font-size: 0.88rem;
+}
+
+.footerMeta {
+  margin-top: 0.5rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  color: #3fa9d6;
+}

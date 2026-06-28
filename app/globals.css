@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  background: #0a0908;
+  color: #f2ede4;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  cursor: none;
+}
+
+@media (max-width: 768px) {
+  body { cursor: auto; }
+}
+
+button, a {
+  font-family: inherit;
+  cursor: none;
+}
+
+@media (max-width: 768px) {
+  button, a { cursor: pointer; }
+}
+
+::selection {
+  background: rgba(232, 144, 46, 0.3);
+  color: #f2ede4;
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0a0908; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #e8902e, #3fa9d6);
+  border-radius: 4px;
+}
